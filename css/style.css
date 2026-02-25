@@ -13,7 +13,7 @@ body {
 
 /* HEADER */
 .topo {
-  background: #0a1d3c;
+  background: #0d114d;
   color: #fff;
   text-align: center;
   padding: 40px 20px 100px;
@@ -37,7 +37,7 @@ body {
   font-family: 'Montserrat', sans-serif;
   font-size: 30px;
   margin: 0 0 5px;
-  color: #e4b118;
+  color: #fdfdfd;
   font-weight: 700;
 }
 
